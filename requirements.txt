@@ -7,3 +7,4 @@ nltk
 requests
 python-dotenv
 ipykernel
+matplotlib
