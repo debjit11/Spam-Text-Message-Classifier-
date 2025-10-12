@@ -2,3 +2,4 @@ spam.csv
 model.pkl
 vectorize.pkl
 .venv
+.ipynb_checkpoints
