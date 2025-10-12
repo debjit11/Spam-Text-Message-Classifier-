@@ -10,7 +10,7 @@
 * [Features](#features)
 * [Repository Structure](#repository-structure)
 * [Prerequisites](#prerequisites)
-  n* [Installation](#installation)
+* [Installation](#installation)
 * [Dataset](#dataset)
 * [Run / Usage](#run--usage)
 * [How the Classifier Works (High Level)](#how-the-classifier-works-high-level)
